@@ -1,6 +1,7 @@
 <p align="center"><img src="screenshots/logo.png" alt="Kdenlive 2026 logo" width="96"></p>
 <h1 align="center">Kdenlive 2026</h1>
 <p align="center">Free open-source video editor for Windows with a multi-track timeline, proxy editing and keyframe effects</p>
+<p align="center"><b>Kdenlive 2026 26.12.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
@@ -101,6 +102,14 @@ Not necessarily. Proxy editing lets you cut through lower-resolution copies and 
 Yes. Project files are portable across the three desktop platforms, and the project bin relocates missing clips through the missing clips dialog.
 
 </details>
+
+<details>
+<summary>Where can I download Kdenlive 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the Kdenlive 2026 26.12.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: kdenlive 2026 free download, kdenlive 2026 download for Windows.
+
+</details>
+
 
 ## Notes
 

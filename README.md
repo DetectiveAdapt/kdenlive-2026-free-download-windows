@@ -1,12 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="Kdenlive 2026 logo" width="96"></p>
 <h1 align="center">Kdenlive 2026</h1>
 <p align="center">Free open-source video editor for Windows with a multi-track timeline, proxy editing and keyframe effects</p>
-<p align="center"><b>Kdenlive 2026 26.12.0 — free download for Windows 10/11 (full version, offline installer, x64)</b></p>
+<p align="center"><b>Kdenlive 2026 26.12.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-26.12.0-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -20,15 +22,16 @@ The interface side brings new Audio Mixer and render button icons, full-text sel
 
 ## Screenshots
 
-![Kdenlive 26.12.0 with a Shadertoy GLSL script running in the clip monitor](screenshots/kdenlive_glsl_script.png)
+![Kdenlive 26.12.0 with a Shadertoy GLSL script running in the clip monitor](screenshots/kdenlive-2026-1.png)
 
-![Kdenlive project bin showing the new frame per second column next to clip durations](screenshots/kdenlive_project_bin.png)
+![Kdenlive project bin showing the new frame per second column next to clip durations](screenshots/kdenlive-2026-2.png)
 
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Multi-track timeline:** Video and audio tracks are stacked freely, with nested sequences, clip groups, mixes, markers, ripple and roll editing, and multiple undo steps backed by a project history.
 - **Stability release:** 26.12.0 closes 32 crashes and fixes edge cases in clip grouping, mixes, ripple editing, insertion, resizing, subtitles and undo/redo, along with two security issues when opening malicious project files.
@@ -39,7 +42,14 @@ The interface side brings new Audio Mixer and render button icons, full-text sel
 - **Project bin with FPS column:** The bin now shows a frame-rate column next to resolution and duration, double-clicking an empty folder row imports clips into that folder, and dropping a file on a tab opens the bin.
 - **Titles, subtitles and export:** Titles and subtitles are edited on the timeline with their own tracks, and the render dialog exports to MP4, MKV, WebM, ProRes and dozens of presets, with the option to render a section or a single timeline range.
 
-## How it works
+## What's new in 26.12.0
+
+- **Multi-track timeline**
+- **Stability release**
+- **Audio ducking and mixer fixes**
+- **Keyframe effects**
+
+## How to install
 
 1. Press the download button on this page and save the Kdenlive installer for Windows from the official site.
 2. Run the setup and finish the wizard; the installer bundles its own FFmpeg and MLT libraries, so nothing else needs to be installed.
@@ -118,6 +128,13 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+*Search tags: kdenlive 2026 · kdenlive 2026 free download · kdenlive 2026 full version · kdenlive 2026 offline installer · kdenlive 2026 windows 11 · kdenlive 2026 windows 10 · kdenlive 2026 setup · kdenlive 2026 x64*
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 

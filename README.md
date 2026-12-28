@@ -11,7 +11,7 @@
 <p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 Kdenlive 2026 is the KDE Foundation's open-source video editor, and version 26.12.0 published on 15 December 2026 is the last release of the year. The project spent 2026 on stability: this build closes 32 crashes and a long list of bugs, and much of the work sits under the hood in project handling, audio processing and monitor overlays. It is a non-linear editor with a multi-track timeline, so clips, transitions and effects are arranged across as many video and audio tracks as the project needs.
@@ -27,7 +27,7 @@ The interface side brings new Audio Mixer and render button icons, full-text sel
 ![Kdenlive project bin showing the new frame per second column next to clip durations](screenshots/kdenlive-2026-2.png)
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 ## Features
@@ -126,7 +126,7 @@ Use the download button on this page — it opens the Kdenlive 2026 26.12.0 offl
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="#"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cc/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
 

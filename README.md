@@ -32,7 +32,6 @@ The interface side brings new Audio Mixer and render button icons, full-text sel
 
 ## Features
 
-
 - **Multi-track timeline:** Video and audio tracks are stacked freely, with nested sequences, clip groups, mixes, markers, ripple and roll editing, and multiple undo steps backed by a project history.
 - **Stability release:** 26.12.0 closes 32 crashes and fixes edge cases in clip grouping, mixes, ripple editing, insertion, resizing, subtitles and undo/redo, along with two security issues when opening malicious project files.
 - **Audio ducking and mixer fixes:** An initial audio ducking implementation lowers a background track whenever narration or dialogue plays, and 5.1 surround playback and mixer levels were corrected.
@@ -120,7 +119,6 @@ Use the download button on this page — it opens the Kdenlive 2026 26.12.0 offl
 
 </details>
 
-
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -128,9 +126,6 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cc/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-
-*Search tags: kdenlive 2026 · kdenlive 2026 free download · kdenlive 2026 full version · kdenlive 2026 offline installer · kdenlive 2026 windows 11 · kdenlive 2026 windows 10 · kdenlive 2026 setup · kdenlive 2026 x64*
 
 ## Credits
 

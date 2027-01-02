@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct main_state {
+struct test_utils_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int main_init(struct main_state *st)
+int test_utils_init(struct test_utils_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int main_init(struct main_state *st)
     return 0;
 }
 
-int main_run(struct main_state *st, const void *data, unsigned int len)
+int test_utils_run(struct test_utils_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int main_run(struct main_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 7460 */
+/* build 4139 */

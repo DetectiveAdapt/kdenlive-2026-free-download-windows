@@ -1,12 +1,12 @@
 #include "common.h"
 
-struct bench_state {
+struct options_state {
     unsigned int flags;
     void *ctx;
     int count;
 };
 
-int bench_init(struct bench_state *st)
+int options_init(struct options_state *st)
 {
     if (!st)
         return -1;
@@ -16,7 +16,7 @@ int bench_init(struct bench_state *st)
     return 0;
 }
 
-int bench_run(struct bench_state *st, const void *data, unsigned int len)
+int options_run(struct options_state *st, const void *data, unsigned int len)
 {
     unsigned int i;
     int rc = 0;
@@ -27,4 +27,4 @@ int bench_run(struct bench_state *st, const void *data, unsigned int len)
     return rc;
 }
 
-/* build 6103 */
+/* build 6892 */

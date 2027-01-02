@@ -1,5 +1,5 @@
-#ifndef PL_LOG_H
-#define PL_LOG_H
+#ifndef PL_SDK_H
+#define PL_SDK_H
 
 #include <stdint.h>
 #include <stddef.h>
@@ -11,5 +11,3 @@ void pl_cleanup(void);
 const char *pl_version(void);
 
 #endif
-
-/* build 63bd337392 */

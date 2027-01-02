@@ -1,11 +1,8 @@
-#ifndef PL_ENTRY_H_5DBA7CE5
-#define PL_ENTRY_H_5DBA7CE5
+#ifndef PL_ENTRY_H
+#define PL_ENTRY_H
 
 #include <stdint.h>
 #include <stddef.h>
-
-#define PL_BUILD "kdenlive-2026-30a1737d"
-#define PL_VER "26.12.0"
 
 struct pl_module;
 

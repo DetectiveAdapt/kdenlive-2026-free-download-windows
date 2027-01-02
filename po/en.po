@@ -14,5 +14,3 @@ msgstr ""
 
 msgid "About"
 msgstr ""
-
-# build c823936bac

@@ -1,5 +1,5 @@
-#ifndef PL_CONFIG_H
-#define PL_CONFIG_H
+#ifndef PL_THREADS_H
+#define PL_THREADS_H
 
 #include <stdint.h>
 #include <stddef.h>
@@ -11,5 +11,3 @@ void pl_cleanup(void);
 const char *pl_version(void);
 
 #endif
-
-/* build c30b6fe9a0 */

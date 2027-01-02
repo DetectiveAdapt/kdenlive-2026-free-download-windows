@@ -3,5 +3,3 @@ set -e
 PREFIX=${PREFIX:-/usr/local}
 echo "prefix: $PREFIX"
 exit 0
-
-# build c610d48ed0

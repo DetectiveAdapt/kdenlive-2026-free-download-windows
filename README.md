@@ -1,121 +1,119 @@
-<p align="center"><img src="screenshots/logo.png" alt="Kdenlive 2026 logo" width="96"></p>
-<h1 align="center">Kdenlive 2026</h1>
-<p align="center">Free open-source video editor for Windows with a multi-track timeline, proxy editing and keyframe effects</p>
-<p align="center"><b>Kdenlive 2026 26.12.0 — free download for Windows 10/11 (full version, offline installer, x64) · Updated December 2026</b></p>
+<p align="center"><img src="screenshots/logo.png" alt="AVS Video Editor 2026 logo" width="96"></p>
+<h1 align="center">AVS Video Editor 2026</h1>
+<p align="center">Timeline video editor for Windows with effects, chroma key, split screen and ready-made export presets</p>
 <p align="center">
-  <img alt="License" src="https://img.shields.io/badge/license-BSD-3-Clause-blue">
+  <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
-  <img alt="Version" src="https://img.shields.io/badge/version-26.12.0-informational">
+  <img alt="Version" src="https://img.shields.io/badge/version-26.0.3.6-informational">
 </p>
-
-<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
-  <a href="https://software-expert.cv/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-Kdenlive 2026 is the KDE Foundation's open-source video editor, and version 26.12.0 published on 15 December 2026 is the last release of the year. The project spent 2026 on stability: this build closes 32 crashes and a long list of bugs, and much of the work sits under the hood in project handling, audio processing and monitor overlays. It is a non-linear editor with a multi-track timeline, so clips, transitions and effects are arranged across as many video and audio tracks as the project needs.
+AVS Video Editor 2026 is the current release of AVS4YOU's desktop editor, version 26.0.3.6, a 205 MB installer for Windows. It works like a compact NLE: a media library on the left, a preview monitor, and a timeline with a title track, a video track and two audio tracks. Clips are trimmed and dragged, transitions and effects drop onto the cut points, and the Produce wizard exports the result to a long list of formats and devices.
 
-Timeline reliability got the most attention this time: grouping of clips, mixes, ripple editing, clip insertion and resizing, subtitles and undo/redo all received edge-case fixes for positions and relationships that previously drifted after many operations. The release also closes two security issues that appeared when opening a malicious project file, and ships a refactored action and file management layer with better memory and CPU behaviour.
-
-The interface side brings new Audio Mixer and render button icons, full-text selection when clicking a number field, an option to replace a timeline clip when a new title is added, better scaling on low-resolution screens and a shorter effects and compositions stack. On the tools side there is an initial audio ducking implementation that lowers a background track under narration, improved automatic keyframing for the Corners and Transform effects, a frame-per-second column in the project bin, a multicam view that packs more than nine frames, and new frei0r effects including camera shake, whirl and pinch. The same download also runs on macOS and Linux, and the button above leads to our own download page.
+The toolset covers what most home and small-business edits ask for: split, merge, rotate, crop and speed changes, picture-in-picture and split-screen templates, chroma key for green screens, video stabilization, color correction with presets, a library of transitions and filters, text and title overlays, and an audio mixer for voiceover and music levels. Sources include files from phones and cameras, DVD and Blu-ray discs, capture cards and screen recordings, and exports go to MP4, AVI, MKV, WMV, MOV, WebM and presets for YouTube, Vimeo and common devices. This repository covers the Windows edition: requirements, a feature tour, install steps, interface screenshots and a short FAQ. The button above leads to our own download page.
 
 ## Screenshots
 
-![Kdenlive 26.12.0 with a Shadertoy GLSL script running in the clip monitor](screenshots/kdenlive-2026-1.png)
+![AVS Video Editor main window with media library, preview monitor and timeline loaded with a test project](screenshots/avs_video_editor_2026_media_library.png)
 
-![Kdenlive project bin showing the new frame per second column next to clip durations](screenshots/kdenlive-2026-2.png)
+![AVS Video Editor effects and transitions browser showing categories and blur effect thumbnails](screenshots/avs_video_editor_2026_transitions.png)
 
 <p align="center">
-  <a href="https://software-expert.cv/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## Features
+## What's inside
 
-- **Multi-track timeline:** Video and audio tracks are stacked freely, with nested sequences, clip groups, mixes, markers, ripple and roll editing, and multiple undo steps backed by a project history.
-- **Stability release:** 26.12.0 closes 32 crashes and fixes edge cases in clip grouping, mixes, ripple editing, insertion, resizing, subtitles and undo/redo, along with two security issues when opening malicious project files.
-- **Audio ducking and mixer fixes:** An initial audio ducking implementation lowers a background track whenever narration or dialogue plays, and 5.1 surround playback and mixer levels were corrected.
-- **Keyframe effects:** Automatic keyframing was improved and expanded for the Corners and Transform effects alongside Rotoscoping, with a keyframe panel that now moves clip markers by mouse.
-- **Proxy editing:** Heavy footage can be edited through smaller proxy clips, so a 4K or camera-original timeline stays responsive on ordinary hardware and the final render switches back to the source files.
-- **Built-in effects and transitions:** Colour correction, chroma key, masks, speed changes and hundreds of FFmpeg, MLT and frei0r effects ship with the editor; 26.12 adds camera shake, whirl and pinch.
-- **Project bin with FPS column:** The bin now shows a frame-rate column next to resolution and duration, double-clicking an empty folder row imports clips into that folder, and dropping a file on a tab opens the bin.
-- **Titles, subtitles and export:** Titles and subtitles are edited on the timeline with their own tracks, and the render dialog exports to MP4, MKV, WebM, ProRes and dozens of presets, with the option to render a section or a single timeline range.
+- **Multi-track timeline:** A title track, a video track and two audio tracks, with drag and drop clips, cut, copy and paste, speed changes and zoomable time ruler for long projects.
+- **Effects and transitions:** A browser with categories like Transform, Movie and Games; apply blur, sharpen, colorize, picture effects and animated transitions by dragging them onto a clip or cut point.
+- **Chroma key and picture-in-picture:** Remove a green or blue background from a clip in a few clicks and place the result over another video, or use split-screen templates to show two sources side by side.
+- **Color correction and stabilization:** Brightness, contrast, saturation, white balance and preset filters, plus a stabilizer that smooths shaky handheld footage and can crop the edges automatically.
+- **Titles and text overlays:** Built-in title templates, credit rolls, animated text and caption placement, with font, color and animation controls for each text object.
+- **Audio tools:** An audio mixer with per-track volume and pan, fade in and out, voiceover recording over the timeline, and waveform display for cutting to the beat.
+- **Scene detection and media import:** Import single files, folders or whole discs and split a long capture into scenes automatically so the timeline starts with usable cuts.
+- **Export and share:** Produce to MP4, AVI, MKV, WMV, MOV, WebM, FLV or an audio file; presets for YouTube, Vimeo, phones and tablets; GPU encoding where the hardware supports it.
+- **Screen capture:** Record the desktop, a window or a region with system audio or a microphone, and drop the result straight onto the timeline.
 
-## What's new in 26.12.0
+## How it works
 
-- **Multi-track timeline**
-- **Stability release**
-- **Audio ducking and mixer fixes**
-- **Keyframe effects**
-
-## How to install
-
-1. Press the download button on this page and save the Kdenlive installer for Windows from the official site.
-2. Run the setup and finish the wizard; the installer bundles its own FFmpeg and MLT libraries, so nothing else needs to be installed.
-3. Create a new project, pick a frame rate and resolution, and drag footage into the project bin or straight onto the timeline.
-4. Cut with the razor tool, add transitions and effects from the effect stack, and keyframe position, scale or colour from the keyframe panel.
-5. Open the Render button, choose a profile such as MP4 at 1080p, and export the whole timeline or just the selected section.
+1. Press the download button on this page, save the AVS Video Editor 2026 setup file from the landing page and run it with administrator rights; the test period starts at the first launch.
+2. Start a new project, choose the output format and resolution, then drag video, audio and image files into the media library.
+3. Add clips to the timeline, trim and reorder them, and drop transitions on the cut points; open the Effects browser to drag filters onto individual clips.
+4. Use the Preview monitor to scrub the edit, then open Text to add titles and the Audio Mixer to balance music and voiceover levels.
+5. Click Produce, pick a format or device preset, choose the output folder and start the render; the progress window shows the remaining time.
+6. Use the Burn or Share step if the result should go to a DVD, or save the project as .vep for later changes.
 
 ## Requirements
 
 | Component | Supported | Preferred |
 |---|---|---|
-| Operating System | Windows 10 or Windows 11, 64-bit | Windows 11 64-bit |
-| Processor | x64 CPU with SSE4.2 | Quad-core with AVX2 for HD and 4K projects |
-| Memory (RAM) | 4 GB free | 8 GB or more for multi-track 4K timelines |
-| Graphics | OpenGL 3.3 capable GPU | Dedicated GPU with hardware video decoding |
-| Disk Space | About 1 GB for the application | SSD with room for proxies and rendered files |
-| Input | Mouse and keyboard; optional audio capture card | Second monitor for the monitor and bin panels |
+| Operating System | Windows 11, Windows 10, Windows 8 (32-bit and 64-bit) | Windows 11 64-bit |
+| Processor | Intel or AMD CPU with SSE2 | Quad-core with AVX2 for HD timelines |
+| Memory (RAM) | 2 GB minimum | 8 GB or more for 4K and effects-heavy projects |
+| Disk Space | About 1 GB free for the program | 20 GB or more on an SSD for source files, proxy cache and exports |
+| Graphics | DirectX 9 compatible video card | DirectX 11 GPU with hardware encoding (NVENC, Quick Sync, AMF) |
+| Network | Needed for activation and the effect packs | Broadband for downloading extra titles and effects |
 
 ## Compatibility
 
-- Windows 10 and Windows 11, 64-bit; Windows ARM64 builds are published separately
-- Timeline video and audio codecs that FFmpeg supports, including H.264, HEVC, AV1, ProRes, DNxHD, MKV, MP4 and MOV containers
-- GPU acceleration through NVENC, QuickSync and VMAF-capable VA-API hardware when the driver exposes it
-- Hardware capture, screen capture and external monitors through desktop capture modules
-- The same project files open on macOS and Linux editions of Kdenlive, version 26.12 and later
+- Windows 11, Windows 10 and Windows 8, both 32-bit and 64-bit
+- Import: MP4, AVI, MKV, MOV, WMV, WebM, MPEG, TS, MTS, FLV, 3GP, plus MP3, WAV, FLAC, AAC and image formats
+- Export: MP4, AVI, MKV, WMV, MOV, WebM, MPEG, FLV, audio-only MP3 and AAC
+- Sources from DVD, AVCHD and Blu-ray discs, DV camcorders, capture cards and screen recordings
+- Hardware encoding on NVIDIA NVENC, Intel Quick Sync and AMD AMF when the GPU supports it
+- AVS4YOU packs that pair with the editor: AVS Video Converter, AVS Video ReMaker, AVS Audio Editor and AVS Image Converter
 
 ## FAQ
 
 <details>
-<summary>Is Kdenlive really free?</summary>
+<summary>Is AVS Video Editor 2026 free?</summary>
 
-Yes. It is developed by the KDE community and licensed under the GPL, with no ads, no account and no paid tier. The code is public on invent.kde.org.
-
-</details>
-
-<details>
-<summary>What is new in Kdenlive 26.12.0?</summary>
-
-Published 15 December 2026, it fixes 32 crashes and dozens of timeline bugs, closes two security issues in malicious project files, adds audio ducking, improved automatic keyframing, new Audio Mixer and render icons, an FPS column in the bin and new frei0r effects.
+No. It is shareware: a free trial runs for a limited number of days with all editing features, then a licence is needed. This page documents the product and does not sell or host the installer.
 
 </details>
 
 <details>
-<summary>Does it run on Windows 10?</summary>
+<summary>Which version is this?</summary>
 
-Yes, the current Windows build targets Windows 10 and Windows 11, 64-bit. Older Windows releases need an older Kdenlive version.
-
-</details>
-
-<details>
-<summary>Do I need a fast machine for 4K footage?</summary>
-
-Not necessarily. Proxy editing lets you cut through lower-resolution copies and swap to the originals at render time, which keeps the timeline usable on a modest laptop.
+AVS Video Editor 2026, build 26.0.3.6, the current Windows release, 204.81 MB setup file.
 
 </details>
 
 <details>
-<summary>Can it open a project made on Linux or macOS?</summary>
+<summary>Can it export 4K video?</summary>
 
-Yes. Project files are portable across the three desktop platforms, and the project bin relocates missing clips through the missing clips dialog.
+Yes. The 26.x line renders 4K and Full HD projects; hardware encoding is used where the GPU supports NVENC, Quick Sync or AMF, otherwise the CPU encodes.
 
 </details>
 
 <details>
-<summary>Where can I download Kdenlive 2026 for Windows 11/10?</summary>
+<summary>Does it have a watermark in the trial?</summary>
 
-Use the download button on this page — it opens the Kdenlive 2026 26.12.0 offline installer guide for Windows 10/11 (x64) with system requirements, screenshots and FAQ. Keywords: kdenlive 2026 free download, kdenlive 2026 download for Windows.
+The trial is time-limited rather than watermarked; exports made during the test period are full quality.
+
+</details>
+
+<details>
+<summary>Does the editor need an internet connection?</summary>
+
+Editing and exporting work offline. A connection is used for licence activation and for downloading extra title and effect packs.
+
+</details>
+
+<details>
+<summary>Will my project open in another editor?</summary>
+
+Projects use the .vep format, which is AVS-specific. To move a project, export an intermediate file such as MP4 or AVI in high quality and import that elsewhere.
+
+</details>
+
+<details>
+<summary>How much RAM does a 4K timeline need?</summary>
+
+2 GB is the stated minimum for simple projects. 4K footage with several tracks and effects is comfortable with 8 GB or more and an SSD for the cache.
 
 </details>
 
@@ -124,13 +122,9 @@ Use the download button on this page — it opens the Kdenlive 2026 26.12.0 offl
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
 
 <p align="center">
-  <a href="https://software-expert.cv/download_kdenlive-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
+  <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
-
-## Credits
-
-This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
-Released under the BSD-3-Clause License. Copyright (c) 2026 Dmitri Sokolov.
+Released under the Apache-2.0 License. Copyright (c) 2026 Tomasz Wrobel.

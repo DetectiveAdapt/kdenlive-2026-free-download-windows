@@ -1,11 +1,14 @@
 <p align="center"><img src="screenshots/logo.png" alt="AVS Video Editor 2026 logo" width="96"></p>
 <h1 align="center">AVS Video Editor 2026</h1>
 <p align="center">Timeline video editor for Windows with effects, chroma key, split screen and ready-made export presets</p>
+<p align="center"><b>AVS Video Editor 2026 26.0.3.6 — free download for Windows 10 and Windows 11 (full version, offline installer, x64) · Updated January 2027</b></p>
 <p align="center">
   <img alt="License" src="https://img.shields.io/badge/license-Apache-2.0-blue">
   <img alt="Windows" src="https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6">
   <img alt="Version" src="https://img.shields.io/badge/version-26.0.3.6-informational">
 </p>
+
+<p align="center"><a href="#screenshots">Screenshots</a> · <a href="#features">Features</a> · <a href="#how-to-install">How to install</a> · <a href="#requirements">Requirements</a> · <a href="#faq">FAQ</a></p>
 
 <p align="center">
   <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
@@ -17,15 +20,16 @@ The toolset covers what most home and small-business edits ask for: split, merge
 
 ## Screenshots
 
-![AVS Video Editor main window with media library, preview monitor and timeline loaded with a test project](screenshots/avs_video_editor_2026_media_library.png)
+![AVS Video Editor main window with media library, preview monitor and timeline loaded with a test project](screenshots/avs-video-editor-2026-1.png)
 
-![AVS Video Editor effects and transitions browser showing categories and blur effect thumbnails](screenshots/avs_video_editor_2026_transitions.png)
+![AVS Video Editor effects and transitions browser showing categories and blur effect thumbnails](screenshots/avs-video-editor-2026-2.png)
 
 <p align="center">
   <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
 
-## What's inside
+## Features
+
 
 - **Multi-track timeline:** A title track, a video track and two audio tracks, with drag and drop clips, cut, copy and paste, speed changes and zoomable time ruler for long projects.
 - **Effects and transitions:** A browser with categories like Transform, Movie and Games; apply blur, sharpen, colorize, picture effects and animated transitions by dragging them onto a clip or cut point.
@@ -37,7 +41,14 @@ The toolset covers what most home and small-business edits ask for: split, merge
 - **Export and share:** Produce to MP4, AVI, MKV, WMV, MOV, WebM, FLV or an audio file; presets for YouTube, Vimeo, phones and tablets; GPU encoding where the hardware supports it.
 - **Screen capture:** Record the desktop, a window or a region with system audio or a microphone, and drop the result straight onto the timeline.
 
-## How it works
+## What's new in 26.0.3.6
+
+- **Multi-track timeline**
+- **Effects and transitions**
+- **Chroma key and picture-in-picture**
+- **Color correction and stabilization**
+
+## How to install
 
 1. Press the download button on this page, save the AVS Video Editor 2026 setup file from the landing page and run it with administrator rights; the test period starts at the first launch.
 2. Start a new project, choose the output format and resolution, then drag video, audio and image files into the media library.
@@ -117,6 +128,14 @@ Projects use the .vep format, which is AVS-specific. To move a project, export a
 
 </details>
 
+<details>
+<summary>Where can I download AVS Video Editor 2026 for Windows 11/10?</summary>
+
+Use the download button on this page — it opens the AVS Video Editor 2026 26.0.3.6 offline installer guide for Windows 10 and Windows 11 (x64) with system requirements, screenshots and FAQ. Keywords: avs video editor 2026 free download, avs video editor 2026 download for Windows.
+
+</details>
+
+
 ## Notes
 
 Independent build. This Windows package was assembled by independent maintainers and is not an official release from the vendor named above. Product names and logos belong to their owners, and nothing here implies endorsement. The build is provided as is, without warranty of any kind.
@@ -124,6 +143,11 @@ Independent build. This Windows package was assembled by independent maintainers
 <p align="center">
   <a href="https://software-expert.cv/download_avs-video-editor-2026"><img src="screenshots/btn_download.png" alt="Install on Windows" width="420"></a>
 </p>
+
+
+## Credits
+
+This guide and its screenshots were prepared by independent maintainers. Windows is a trademark of Microsoft Corporation. All product names, logos, and brands are property of their respective owners.
 
 ## License
 
